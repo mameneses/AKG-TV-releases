@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated": "2026-12-12T11:30:00Z",
+  "games": [
+    {"id": "nba-2026-12-12-gsw-cle", "teams": ["warriors"], "competition": "nba", "home": "Cleveland Cavaliers", "away": "Golden State Warriors", "start": "2026-12-13T01:00:00Z",
+     "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
+    {"id": "nba-2026-12-14-gsw-mem", "teams": ["warriors"], "competition": "nba", "home": "Memphis Grizzlies", "away": "Golden State Warriors", "start": "2026-12-15T01:00:00Z",
+     "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}, {"country": "INT", "name": "DAZN"}]},
+    {"id": "nba-2026-12-16-gsw-ind", "teams": ["warriors"], "competition": "nba", "home": "Indiana Pacers", "away": "Golden State Warriors", "start": "2026-12-17T00:00:00Z",
+     "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}, {"country": "INT", "name": "DAZN"}]},
+    {"id": "nba-2026-12-18-gsw-tor", "teams": ["warriors"], "competition": "nba", "home": "Toronto Raptors", "away": "Golden State Warriors", "start": "2026-12-19T00:30:00Z",
+     "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
+    {"id": "nba-2026-12-23-gsw-lac", "teams": ["warriors"], "competition": "nba", "home": "LA Clippers", "away": "Golden State Warriors", "start": "2026-12-24T03:30:00Z",
+     "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
+    {"id": "laliga-2026-12-12-mal-fcb", "teams": ["barcelona"], "competition": "laliga", "home": "Málaga CF", "away": "FC Barcelona", "start": "2026-12-12T17:30:00Z",
+     "broadcasters": [{"country": "UK", "name": "LALIGATV"}, {"country": "US", "name": "ESPN Deportes"}, {"country": "US", "name": "ESPN+"}]},
+    {"id": "copa-2026-12-15-zar-fcb", "teams": ["barcelona"], "competition": "copa", "home": "Real Zaragoza", "away": "FC Barcelona", "start": "2026-12-15T20:00:00Z",
+     "broadcasters": [{"country": "UK", "name": "Premier Sports 1"}, {"country": "US", "name": "ESPN+"}]},
+    {"id": "laliga-2026-12-19-fcb-rso", "teams": ["barcelona"], "competition": "laliga", "home": "FC Barcelona", "away": "Real Sociedad", "start": "2026-12-19T20:00:00Z",
+     "broadcasters": [{"country": "UK", "name": "Disney+"}, {"country": "US", "name": "ESPN Deportes"}, {"country": "US", "name": "ESPN+"}]}
+  ]
+}
