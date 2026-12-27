@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26T11:44:38Z",
+  "updated": "2026-12-27T11:44:47Z",
   "games": [
     {"id": "nba-2026-12-27-min-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Minnesota Timberwolves", "start": "2026-12-28T01:30:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}, {"country": "US", "name": "DAZN"}]},
     {"id": "nba-2026-12-28-gsw-phx", "teams": ["warriors"], "competition": "nba", "home": "Phoenix Suns", "away": "Golden State Warriors", "start": "2026-12-29T02:00:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}, {"country": "US", "name": "Arizona's Family"}]},
@@ -10,6 +10,7 @@
     {"id": "nba-2027-01-07-det-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Detroit Pistons", "start": "2027-01-08T03:00:00Z", "broadcasters": []},
     {"id": "nba-2027-01-09-chi-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Chicago Bulls", "start": "2027-01-10T01:30:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
     {"id": "laliga-2027-01-02-esp-fcb", "teams": ["barcelona"], "competition": "laliga", "home": "RCD Espanyol", "away": "FC Barcelona", "start": "2027-01-02T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}, {"country": "US", "name": "ESPN Deportes"}, {"country": "UK", "name": "Disney+"}, {"country": "MX", "name": "Sky Sports"}]},
-    {"id": "copa-2027-01-07-spg-fcb", "teams": ["barcelona"], "competition": "copa", "home": "Sporting de Gijón", "away": "FC Barcelona", "start": "2027-01-07T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}]}
+    {"id": "copa-2027-01-07-spg-fcb", "teams": ["barcelona"], "competition": "copa", "home": "Sporting de Gijón", "away": "FC Barcelona", "start": "2027-01-07T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}]},
+    {"id": "laliga-2027-01-10-osa-fcb", "teams": ["barcelona"], "competition": "laliga", "home": "CA Osasuna", "away": "FC Barcelona", "start": "2027-01-10T20:00:00Z", "broadcasters": [{"country": "US", "name": "ESPN+"}]}
   ]
 }
