@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T11:44:34Z",
+  "updated": "2027-01-02T11:44:29Z",
   "games": [
     {"id": "nba-2027-01-02-bkn-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Brooklyn Nets", "start": "2027-01-03T01:30:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}, {"country": "US", "name": "YES Network"}]},
     {"id": "nba-2027-01-06-nyk-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "New York Knicks", "start": "2027-01-07T03:00:00Z", "broadcasters": [{"country": "US", "name": "ESPN"}]},
@@ -8,8 +8,9 @@
     {"id": "nba-2027-01-09-chi-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Chicago Bulls", "start": "2027-01-10T01:30:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
     {"id": "nba-2027-01-12-sac-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Sacramento Kings", "start": "2027-01-13T04:00:00Z", "broadcasters": [{"country": "US", "name": "NBC"}, {"country": "US", "name": "Peacock"}]},
     {"id": "nba-2027-01-13-cha-gsw", "teams": ["warriors"], "competition": "nba", "home": "Golden State Warriors", "away": "Charlotte Hornets", "start": "2027-01-14T03:00:00Z", "broadcasters": [{"country": "US", "name": "NBC Sports Bay Area"}]},
+    {"id": "nba-2027-01-15-gsw-atl", "teams": ["warriors"], "competition": "nba", "home": "Atlanta Hawks", "away": "Golden State Warriors", "start": "2027-01-16T00:00:00Z", "broadcasters": []},
     {"id": "laliga-2027-01-02-esp-fcb", "teams": ["barcelona"], "competition": "laliga", "home": "RCD Espanyol", "away": "FC Barcelona", "start": "2027-01-02T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}, {"country": "US", "name": "ESPN Deportes"}, {"country": "UK", "name": "Disney+"}, {"country": "MX", "name": "Sky Sports"}, {"country": "ES", "name": "DAZN"}, {"country": "UK", "name": "Premier Sports 2"}, {"country": "CA", "name": "TSN"}, {"country": "AU", "name": "beIN SPORTS 2"}, {"country": "ZA", "name": "SuperSport Máximo 3"}, {"country": "AR", "name": "ESPN"}]},
-    {"id": "copa-2027-01-07-spg-fcb", "teams": ["barcelona"], "competition": "copa", "home": "Sporting de Gijón", "away": "FC Barcelona", "start": "2027-01-07T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}]},
+    {"id": "copa-2027-01-07-spg-fcb", "teams": ["barcelona"], "competition": "copa", "home": "Sporting de Gijón", "away": "FC Barcelona", "start": "2027-01-07T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}, {"country": "MX", "name": "Sky Sports"}]},
     {"id": "laliga-2027-01-10-osa-fcb", "teams": ["barcelona"], "competition": "laliga", "home": "CA Osasuna", "away": "FC Barcelona", "start": "2027-01-10T20:00:00Z", "broadcasters": [{"country": "ES", "name": "Movistar Plus+"}, {"country": "US", "name": "ESPN+"}, {"country": "UK", "name": "Premier Sports 1"}]}
   ]
 }
